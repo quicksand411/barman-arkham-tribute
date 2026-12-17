@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1013">
+<meta name="description" content="An independent fan tribute to the Batman: Arkham saga. Explore the games, their stories and the legacy of Gotham's Dark Knight.">
+<meta property="og:title" content="ARKHAM — The Dark Knight Saga">
+<meta property="og:description" content="A cinematic retrospective of the Batman: Arkham games.">
+<title>ARKHAM — The Dark Knight Saga</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Arkham home"><span class="brand-mark">A<span>.</span></span><span>ARKHAM<span class="brand-caption">THE DARK KNIGHT SAGA</span></span></a>
+  <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">Menu<span></span></button>
+  <nav id="nav" aria-label="Main navigation">
+    <a href="#games">The games</a><a href="#timeline">Timeline</a><a href="#beyond">Beyond the saga</a>
+  </nav>
+  <span class="edition">UNOFFICIAL FAN TRIBUTE</span>
+</header>
+<main id="main">
+<section class="hero" id="top" aria-label="Arkham saga">
+  <div class="projector" id="projector">
+    <div class="hero-art" aria-hidden="true">
+      <img id="heroImage" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/library_hero.jpg?t=1794605442" alt="" fetchpriority="high">
+      <div class="art-shade"></div>
+    </div>
+    <div class="hero-body">
+      <div class="feature-meta"><span id="heroYear">2015</span><span class="rule"></span><span id="heroStudio">ROCKSTEADY STUDIOS</span></div>
+      <h1><span class="hero-batman">BATMAN</span><span class="hero-title" id="heroTitle">ARKHAM<br>KNIGHT</span></h1>
+      <p id="heroDescription">Gotham faces its darkest night. With the city evacuated and Scarecrow closing in, the Dark Knight confronts an enemy who knows his every move.</p>
+      <div class="hero-actions"><a class="action" href="#games" id="explore">EXPLORE THE SAGA</a><a href="https://store.steampowered.com/app/208650/" id="gameLink" class="text-link" target="_blank" rel="noopener">Game details <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <div class="projection-caption"><span id="heroLocation">GOTHAM CITY</span><span id="heroIndex">04 / 04</span></div>
+  </div>
+  <div class="filmstrip" aria-label="Select a game" id="filmstrip">
+    <button type="button" class="chapter" data-game="asylum" aria-pressed="false"><img alt="" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35140/library_600x900.jpg?t=1794604349"><span><small>2009</small>ASYLUM</span></button>
+    <button type="button" class="chapter" data-game="city" aria-pressed="false"><img alt="" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/library_600x900.jpg?t=1794604828"><span><small>2011</small>CITY</span></button>
+    <button type="button" class="chapter" data-game="origins" aria-pressed="false"><img alt="" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209000/library_600x900.jpg?t=1746562474"><span><small>2013</small>ORIGINS</span></button>
+    <button type="button" class="chapter" data-game="knight" aria-pressed="true"><img alt="" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/library_600x900.jpg?t=1794605442"><span><small>2015</small>KNIGHT</span></button>
+  </div>
+  <p id="announcement" class="sr-only" aria-live="polite"></p>
+</section>
+<section id="games" class="section games-section">
+  <div class="section-intro">
+    <h2>ONE CITY.<br><em>FOUR LEGENDS.</em></h2>
+    <p>From the corridors of Arkham Asylum to the rain-soaked skyline of Gotham. Four games. Four defining nights. One unforgettable journey.</p>
+  </div>
+  <div class="poster-grid">
+    <article class="poster"><a class="poster-art" href="#top" data-feature="asylum"><img loading="lazy" alt="Batman: Arkham Asylum cover art" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/35140/library_600x900.jpg?t=1794604349"><span class="poster-year">2009</span></a><div class="poster-text"><h3>Arkham Asylum</h3><p>Trapped inside the island facility, Batman faces a night orchestrated by the Joker.</p><a href="https://store.steampowered.com/app/35140/" target="_blank" rel="noopener">Game details</a></div></article>
+    <article class="poster"><a class="poster-art" href="#top" data-feature="city"><img loading="lazy" alt="Batman: Arkham City cover art" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200260/library_600x900.jpg?t=1794604828"><span class="poster-year">2011</span></a><div class="poster-text"><h3>Arkham City</h3><p>A vast prison district holds Gotham's most dangerous criminals, and a conspiracy runs beneath its streets.</p><a href="https://store.steampowered.com/app/200260/" target="_blank" rel="noopener">Game details</a></div></article>
+    <article class="poster"><a class="poster-art" href="#top" data-feature="origins"><img loading="lazy" alt="Batman: Arkham Origins cover art" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/209000/library_600x900.jpg?t=1746562474"><span class="poster-year">2013</span></a><div class="poster-text"><h3>Arkham Origins</h3><p>On a snowy Christmas Eve, a younger Batman is hunted by elite assassins and tested by his own resolve.</p><a href="https://store.steampowered.com/app/209000/" target="_blank" rel="noopener">Game details</a></div></article>
+    <article class="poster"><a class="poster-art" href="#top" data-feature="knight"><img loading="lazy" alt="Batman: Arkham Knight cover art" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/208650/library_600x900.jpg?t=1794605442"><span class="poster-year">2015</span></a><div class="poster-text"><h3>Arkham Knight</h3><p>Scarecrow and the mysterious Arkham Knight turn the whole of Gotham into a battleground.</p><a href="https://store.steampowered.com/app/208650/" target="_blank" rel="noopener">Game details</a></div></article>
+  </div>
+</section>
+<section class="timeline-section" id="timeline">
+  <div class="section timeline-layout">
+    <div><h2>THE ORDER<br>OF THE NIGHT.</h2><p>Experience the games as they arrived, or follow Batman's journey in story order.</p><div class="switch" role="group" aria-label="Timeline order"><button type="button" data-order="release" aria-pressed="true">Release order</button><button type="button" data-order="story" aria-pressed="false">Story order</button></div></div>
+    <ol id="timelineList" class="timeline-list"><li><span>2009</span><span>Arkham Asylum</span><small>Rocksteady Studios</small></li><li><span>2011</span><span>Arkham City</span><small>Rocksteady Studios</small></li><li><span>2013</span><span>Arkham Origins</span><small>WB Games Montréal</small></li><li><span>2015</span><span>Arkham Knight</span><small>Rocksteady Studios</small></li></ol>
+  </div>
+</section>
+<section class="section beyond-section" id="beyond">
+  <div class="section-intro"><h2>BEYOND<br>THE SAGA.</h2><p>Other chapters explore the Arkham world from new perspectives, platforms and points in Batman's career.</p></div>
+  <div class="beyond-list">
+    <article><div><span>2013 · HANDHELD / CONSOLE</span><h3>Arkham Origins Blackgate</h3><p>Return to Blackgate Penitentiary in a side-scrolling adventure set after Origins.</p></div><a href="https://store.steampowered.com/app/267490/" target="_blank" rel="noopener">Explore the game</a></article>
+    <article><div><span>2016 · VIRTUAL REALITY</span><h3>Arkham VR</h3><p>Step into Batman's perspective and investigate a disturbing mystery.</p></div><a href="https://store.steampowered.com/app/502820/" target="_blank" rel="noopener">Explore the game</a></article>
+    <article><div><span>2024 · META QUEST 3 / 3S</span><h3>Arkham Shadow</h3><p>Between Origins and Asylum, a new threat called the Rat King rises in Gotham.</p></div><a href="https://www.dc.com/games/batman-arkham-shadow-2024" target="_blank" rel="noopener">Explore the game</a></article>
+  </div>
+</section>
+</main>
+<footer class="footer"><div><a class="brand" href="#top"><span class="brand-mark">A<span>.</span></span><span>ARKHAM</span></a><p>Made by a fan, for fans. An independent, noncommercial tribute.</p></div><p>Batman, Arkham and related characters and artwork belong to their respective rights holders. This site is not affiliated with DC, Warner Bros. Games or the game developers.</p><a href="#top">Back to top</a></footer>
+<script src="script.js" defer></script>
+</body></html>

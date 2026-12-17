@@ -21,7 +21,8 @@ function setGame(key) {
   $('heroDescription').textContent = g.description;
   $('heroLocation').textContent = g.location;
   $('heroIndex').textContent = String(releaseOrder.indexOf(key)+1).padStart(2,'0') + ' / 04';
-  $('gameLink').href = 'https://store.steampowered.com/app/'+g.id+'/';
+  $('gameLink').href = '/games/'+key+'/';
+  document.dispatchEvent(new CustomEvent('arkham:game',{detail:key}));
   chapters.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.game===key)));
   $('announcement').textContent = 'Now showing Batman: Arkham '+g.title.toLowerCase()+', '+g.year;
   art.classList.add('loading');

@@ -1,4 +1,4 @@
-# ARKHAM — The Dark Knight Saga / v2
+# ARKHAM — The Dark Knight Saga / v2.2
 
 An independent, noncommercial fan showcase. English-language original editorial design; not an official product.
 
@@ -8,15 +8,15 @@ Replace the previous project's files with the contents of this archive (the `pub
 For a static preview run `python3 -m http.server 8080 --directory public` and open http://localhost:8080. Serverless media will not load with this preview; use `vercel dev` (requires Vercel CLI) for the full experience.
 
 ## Content
-Seven game pages, 92 unique character entries and 200 game-specific dossiers, including the Batmobile. The roster covers major characters, selected supporting cast, biography-only entries and DLC; it is not a definitive index of every named minor NPC or mobile spin-off. Profiles are original summaries; some portraits depict the general DC character rather than the exact game costume. Platform indicators describe released platforms, not present-day regional store availability. The Suicide Squad footer is a fan joke, explicitly distinguished from official continuity.
+Seven game pages, 92 unique character entries and 200 game-specific dossiers, including the Batmobile. The roster covers major characters, selected supporting cast, biography-only entries and DLC; it is not a definitive index of every named minor NPC or mobile spin-off. Profiles are original summaries. Game portraits are keyed by both game and character. Missing game-specific images are left unfilled; no comic or cross-game fallback is used. Platform indicators describe released platforms, not present-day regional store availability. The Suicide Squad footer is a fan joke, explicitly distinguished from official continuity.
 
-The catalog is editable in `games.json`, `characters.tsv`, `portraits.json`, and `comics.json`. Run `python3 build_catalog.py` after changing these files. The homepage has independent copy in `public/index.html` and `public/script.js`.
+The catalog is editable in `games.json`, `characters.tsv`, `game-portraits.json`, and `comics.json`. Run `python3 build_catalog.py` after changing these files. The homepage has independent copy in `public/index.html` and `public/script.js`.
 
 ## External assets
 - Steam game artwork and screenshots: https://store.steampowered.com/ (Steam CDN and appdetails API). Gallery falls back to promotional artwork if the screenshot request fails.
-- Character artwork and comics: https://www.dc.com/ (DC product/character pages and CDN); Arkham community wiki portraits via https://arkhamcity.fandom.com/ and https://arkham.wiki/ if available.
-- Transparent Batman cutouts for the homepage: https://www.pngkey.com/ (third-party image links; per-game URLs listed in games.json). Swap these for approved local transparent PNGs in public/assets/renders when available, and rebuild the catalog. If the files cannot load the feature retains its background artwork.
-- Fonts: Google Fonts (Barlow and Barlow Condensed). Custom reticle cursors are original SVG files.
+- Character artwork: game-specific images from https://arkhamcity.fandom.com/wiki/Character_Bio and explicitly tagged images from character pages on the same wiki. Comics covers retain their DC publisher sources. In-game character biographies may contain illustrated portraits, especially in Asylum.
+- The homepage uses only game background artwork. The character lookup prefers a verified game-specific render, then an in-game biography; no other continuity is substituted.
+- Fonts: Google Fonts (Barlow and Barlow Condensed). The standard system cursor is used.
 - Cover and portrait URLs are external and not bundled. External servers may block requests or change URLs. Comics without a cover and failed portraits display a text fallback.
 
 Batman, Arkham and related characters and images are owned by their respective rights holders. Review each asset's terms and replace it with imagery you have permission to publish before deploying publicly. No affiliation with DC, Warner Bros. Games or the developers.

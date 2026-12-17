@@ -1,7 +1,7 @@
 'use strict';
 (async()=>{
-  const projector=document.getElementById('projector'),render=document.getElementById('heroRender'),heroPlatforms=document.getElementById('heroPlatforms');
-  if(!projector||!render||!heroPlatforms)return;
+  const heroPlatforms=document.getElementById('heroPlatforms');
+  if(!heroPlatforms)return;
   document.querySelectorAll('.beyond-cover img').forEach(img=>{const fail=()=>img.classList.add('image-failed');img.addEventListener('error',fail);if(img.complete&&!img.naturalWidth)fail()});
   let catalog;try{const res=await fetch('/catalog.json');catalog=await res.json();}catch{return}
   const games=catalog.games;
@@ -20,13 +20,5 @@
   }
   let active=document.querySelector('.chapter[aria-pressed=true]')?.dataset.game||'knight';drawPlatforms(heroPlatforms,active);
   document.querySelectorAll('[data-platforms]').forEach(n=>drawPlatforms(n,n.dataset.platforms));
-  render.addEventListener('error',()=>{render.hidden=true;render.classList.remove('switching')});
-  if(render.complete&&!render.naturalWidth)render.hidden=true;
-  let serial=0;
-  function setRender(key){drawPlatforms(heroPlatforms,key);const source=games[key]?.render;if(!source){render.hidden=true;return;}const now=++serial;render.classList.add('switching');const img=new Image();img.onload=()=>{if(serial!==now)return;render.src=source;render.hidden=false;render.classList.remove('switching')};img.onerror=()=>{if(serial!==now)return;render.hidden=true;render.classList.remove('switching')};img.src=source;}
-  document.addEventListener('arkham:game',e=>setRender(e.detail));if(active!=='knight')setRender(active);
-  if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').matches){
-    projector.addEventListener('pointermove',e=>{const b=projector.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;projector.style.setProperty('--px',(x*34).toFixed(2)+'px');projector.style.setProperty('--py',(y*22).toFixed(2)+'px')});
-    projector.addEventListener('pointerleave',()=>{projector.style.setProperty('--px','0px');projector.style.setProperty('--py','0px')});
-  }
+  document.addEventListener('arkham:game',e=>drawPlatforms(heroPlatforms,e.detail));
 })();

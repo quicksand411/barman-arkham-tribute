@@ -2,7 +2,7 @@ import json, html, pathlib, re
 P=pathlib.Path(__file__).resolve().parent
 OUT=P/'public'
 games=json.loads((P/'games.json').read_text())
-portraits=json.loads((P/'portraits.json').read_text())
+portraits=json.loads((P/'game-portraits.json').read_text())
 comics=json.loads((P/'comics.json').read_text())
 chars=[]
 for line in (P/'characters.tsv').read_text().splitlines():
@@ -28,15 +28,15 @@ def page(title,desc,body):
     return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c1013"><meta name="description" content="{esc(desc)}"><title>{esc(title)} | ARKHAM</title><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/expansion.css"><link rel="icon" href="/favicon.svg"></head><body><a class="skip" href="#main">Skip to content</a>{nav()}<main id="main">{body}</main>{footer()}<script src="/site.js" defer></script></body></html>'
 def write(route,title,desc,body):
     d=OUT/route.strip('/');d.mkdir(parents=True,exist_ok=True);(d/'index.html').write_text(page(title,desc,body))
-def portrait(c,g=None):
-    src=''
-    if g and c['slug']=='batman' and g.get('render'):src=g['render']
-    elif c['slug'] in portraits:src=dc+portraits[c['slug']]+'?w=400'
+def portrait(c,key):
+    entry=portraits.get(key,{}).get(c['slug'],{})
+    src=entry.get('image','')
+    kind=entry.get('kind','missing')
     attr=f' src="{esc(src)}"' if src else ''
-    return f'<div class="portrait"><span class="portrait-fallback">{esc(c["name"])}</span><img{attr} data-portrait="{esc(c["slug"])}" alt="{esc(c["name"])} portrait" loading="lazy" {"data-keep=1" if g and c["slug"]=="batman" and g.get("render") else ""}></div>'
+    return f'<div class="portrait portrait-{esc(key)}" data-image-kind="{esc(kind)}"><span class="portrait-fallback">{esc(c["name"])}<small>Game portrait unavailable</small></span><img{attr} data-portrait="{esc(c["slug"])}" data-game="{esc(key)}" alt="{esc(c["name"])} — {esc(games[key]["title"])}" loading="lazy"></div>'
 def linkchar(key,c):return f'/games/{key}/characters/{c["slug"]}/'
 def card(key,c):
-    return f'<a class="character-card" data-role="{esc(c["role"])}" data-search="{esc(c["name"]+" "+c["identity"])}" href="{linkchar(key,c)}">{portrait(c,games[key])}<div><span class="category">{esc(c["role"])}</span><h3>{esc(c["name"])}</h3><p>{esc(c["identity"])}</p></div></a>'
+    return f'<a class="character-card" data-role="{esc(c["role"])}" data-search="{esc(c["name"]+" "+c["identity"])}" href="{linkchar(key,c)}">{portrait(c,key)}<div><span class="category">{esc(c["role"])}</span><h3>{esc(c["name"])}</h3><p>{esc(c["identity"])}</p></div></a>'
 def roster_controls():
     return '<div class="roster-tools"><label>Search characters <input type="search" data-filter-search placeholder="Name or alias"></label><label>Role <select data-filter-role><option value="">All roles</option>'+''.join(f'<option>{r}</option>' for r in ('Hero','Ally','Antihero','Villain','Antagonist','Civilian','Reference','Equipment'))+'</select></label></div><p class="filter-count" aria-live="polite"></p>'
 references={
@@ -58,7 +58,7 @@ for key,g in games.items():
         if c['slug']=='batman':
             note={'asylum':'The island becomes a hostile maze as Batman investigates the takeover.','city':'Batman investigates the prison district and Hugo Strange’s plans.','origins':'An inexperienced Batman faces assassins and learns to trust allies.','knight':'Batman confronts Scarecrow, the Arkham Knight and his own past.','blackgate':'Batman investigates the prison uprising after Origins.','vr':'Batman follows forensic evidence in a first-person mystery.','shadow':'Batman investigates the Rat King and the unrest in Gotham.'}[key]
         others=''.join(f'<a href="{linkchar(k,c)}">{esc(games[k]["title"])}</a>' for k in c['games'] if k!=key)
-        body=f'<section class="dossier"><div class="dossier-image">{portrait(c,g)}</div><div class="dossier-copy"><a class="breadcrumb" href="/games/{key}/#cast">{esc(g["title"])} / Cast</a><span class="category">{esc(c["role"])}</span><h1>{esc(c["name"]).upper()}</h1><span class="identity">{esc(c["identity"])}</span><p>{esc(c["description"])}</p><h2>In {esc(g["title"])}</h2><p>{esc(note)}</p><p class="image-note">Portraits are sourced from publicly available character artwork and may depict a different costume or interpretation.</p><div class="other-games">{others}</div><a class="action" href="/games/{key}/#cast">BACK TO CAST</a></div></section>'
+        body=f'<section class="dossier"><div class="dossier-image">{portrait(c,key)}</div><div class="dossier-copy"><a class="breadcrumb" href="/games/{key}/#cast">{esc(g["title"])} / Cast</a><span class="category">{esc(c["role"])}</span><h1>{esc(c["name"]).upper()}</h1><span class="identity">{esc(c["identity"])}</span><p>{esc(c["description"])}</p><h2>In {esc(g["title"])}</h2><p>{esc(note)}</p><p class="image-note">Images show the corresponding game’s character artwork or in-game dossier. If no game-specific image is available, the portrait stays unfilled.</p><div class="other-games">{others}</div><a class="action" href="/games/{key}/#cast">BACK TO CAST</a></div></section>'
         write(f'games/{key}/characters/{c["slug"]}',c['name']+' — '+g['title'],c['description'],body)
 # Global roster: one card per character with a path to its first game
 global_section='<section class="section"><div class="section-intro"><h2>GOTHAM<br><em>ARCHIVE.</em></h2><p>Explore '+str(len(chars))+' featured dossiers across the Arkham games. Choose a game from the navigation or search a name here.</p></div>'+roster_controls()+'<div class="character-grid">'+''.join(card(c['games'][0],c) for c in sorted(chars,key=lambda c:c['name']))+'</div><p class="empty-results" hidden>No matching characters.</p></section>'
@@ -69,7 +69,7 @@ for name,year,desc,img,url in comics:
     comic_html+=f'<article class="comic-card"><a class="comic-cover" href="{esc(url)}" target="_blank" rel="noopener">{im}<span>{esc(name)}</span></a><div><span class="category">{esc(year)}</span><h3>{esc(name)}</h3><p>{esc(desc)}</p><a href="{esc(url)}" target="_blank" rel="noopener">Publisher page</a></div></article>'
 write('comics','Comics','Discover the official tie-in comics and collections of the Arkham universe.',f'<section class="section"><div class="section-intro"><h2>BEYOND<br><em>THE SCREEN.</em></h2><p>The Arkham stories continued in comics. Discover official tie-ins and collected editions. Some entries contain spoilers or continuity differences.</p></div><div class="comics-grid">{comic_html}</div></section>')
 # public data for homepage + serverless allowlist
-catalog={'games':games,'characters':chars,'portraits':portraits}
+catalog={'games':games,'characters':chars,'gamePortraits':portraits}
 (P/'catalog.json').write_text(json.dumps(catalog,ensure_ascii=False))
 (OUT/'catalog.json').write_text(json.dumps(catalog,ensure_ascii=False))
 print(f'Generated {len(games)} games, {len(chars)} characters and {sum(len(c["games"]) for c in chars)} game-specific dossiers.')

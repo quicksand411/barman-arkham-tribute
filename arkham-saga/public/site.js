@@ -5,18 +5,65 @@ const toggle = document.querySelector('.menu-toggle'), nav=document.getElementBy
 if(toggle&&nav){const close=()=>{toggle.setAttribute('aria-expanded','false');nav.classList.remove('open')};toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){close();toggle.focus()}})}
 const portraitImgs=[...document.querySelectorAll('[data-portrait]')];
 const portraitCache=new Map();
-function loadPortrait(img){
-  if(img.dataset.loaded) return;
-  img.dataset.loaded='1';
-  img.addEventListener('error',()=>img.classList.add('image-failed'));
-  img.addEventListener('load',()=>img.classList.remove('image-failed'));
-  if(img.complete&&img.getAttribute('src')&&!img.naturalWidth)img.classList.add('image-failed');
-  if(img.dataset.keep) return;
-  const key=img.dataset.portrait;
-  if(!portraitCache.has(key))portraitCache.set(key,api('character='+encodeURIComponent(key)).catch(()=>null));
-  portraitCache.get(key).then(data=>{if(data?.image&&data.image!==img.src){const test=new Image();test.onload=()=>{img.src=data.image;img.classList.remove('image-failed')};test.src=data.image;}});
+const pendingPortraits=[];
+let activePortraits=0;
+// Limit simultaneous requests when a whole row becomes visible.
+function pumpPortraits(){
+  while(activePortraits<6&&pendingPortraits.length){
+    const run=pendingPortraits.shift();activePortraits++;
+    run().finally(()=>{activePortraits--;pumpPortraits()});
+  }
 }
-if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){observer.unobserve(e.target);loadPortrait(e.target)}}),{rootMargin:'200px'});portraitImgs.forEach(im=>observer.observe(im))}else portraitImgs.forEach(loadPortrait);
+function getPortrait(game,character){
+  const key=game+":"+character;
+  if(!portraitCache.has(key)){
+    portraitCache.set(key,new Promise(resolve=>{
+      pendingPortraits.push(async()=>{
+        try{
+          let result;
+          for(let attempt=0;attempt<2;attempt++){
+            try{result=await api('game='+encodeURIComponent(game)+'&character='+encodeURIComponent(character)+'&v=3');break}catch(err){if(attempt===0)await new Promise(r=>setTimeout(r,350))}
+          }
+          resolve(result||null);
+        }catch{resolve(null)}
+      });pumpPortraits();
+    }));
+  }
+  return portraitCache.get(key);
+}
+function loadPortrait(img){
+  if(img.dataset.loaded)return;
+  img.dataset.loaded='1';
+  img.loading='eager';
+  let attempted=false;
+  function fetchPortrait(){
+    if(attempted)return;
+    attempted=true;
+    getPortrait(img.dataset.game,img.dataset.portrait).then(data=>{
+      if(!data?.image||data.game!==img.dataset.game||data.character!==img.dataset.portrait||data.image===img.src)return;
+      // Decode before replacing the existing picture; a failed external image
+      // must not replace a working fallback.
+      const test=new Image();
+      test.onload=()=>{img.src=data.image;img.closest('.portrait').dataset.imageKind=data.kind||'render';img.classList.remove('image-failed')};
+      test.src=data.image;
+    });
+  }
+  img.addEventListener('error',()=>{img.classList.add('image-failed');fetchPortrait()});
+  img.addEventListener('load',()=>img.classList.remove('image-failed'));
+  const existing=img.getAttribute('src');
+  const broken=existing&&img.complete&&!img.naturalWidth;
+  if(broken)img.classList.add('image-failed');
+  if(img.closest('.portrait')?.dataset.imageKind!=='render'||!existing||broken)fetchPortrait();
+}
+// Observe the visible portrait frame, not its hidden img. Images without
+// an initial src have display:none and cannot intersect the viewport.
+if('IntersectionObserver' in window){
+  const frames=new Map(portraitImgs.map(img=>[img.closest('.portrait')||img,img]));
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+    if(e.isIntersecting){observer.unobserve(e.target);loadPortrait(frames.get(e.target))}
+  }),{rootMargin:'300px'});
+  frames.forEach((img,frame)=>observer.observe(frame));
+}else portraitImgs.forEach(loadPortrait);
 const search=document.querySelector('[data-filter-search]'),role=document.querySelector('[data-filter-role]'),cards=[...document.querySelectorAll('.character-card')];
 function filter(){let n=0;const term=(search?.value||'').toLowerCase().trim(),r=role?.value||'';cards.forEach(c=>{const show=(!r||r===c.dataset.role)&&c.dataset.search.toLowerCase().includes(term);c.hidden=!show;if(show)n++});const count=document.querySelector('.filter-count'),empty=document.querySelector('.empty-results');if(count)count.textContent=n+' characters';if(empty)empty.hidden=n!==0;}
 search?.addEventListener('input',filter);role?.addEventListener('change',filter);if(cards.length)filter();

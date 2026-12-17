@@ -1,0 +1,580 @@
+{
+  "asylum": {
+    "batman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/ba/BAABatmanCharacterRender.jpeg/revision/latest",
+      "kind": "render"
+    },
+    "joker": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/73/JokerAAScarecrowScene.jpg/revision/latest",
+      "kind": "render"
+    },
+    "quincy-sharp": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/39/Quincybioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "frank-boles": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/97/Frankbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "killer-croc": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d0/Crocbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "harley-quinn": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/8c/AA_Harley.jpg/revision/latest",
+      "kind": "render"
+    },
+    "penguin": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d1/Penguinbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "two-face": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f1/Twofacebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "prometheus": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f1/Prometheusbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "great-white-shark": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/b9/Sharkbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "ventriloquist": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/de/Ventrilobioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "hugo-strange": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/67/Hugobioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "black-mask": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/dc/Maskbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "calendar-man": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/92/Calendarbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "oracle": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/70/Oraclebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "gordon": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d0/Gordonbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "penelope-young": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/1f/Penelopebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "riddler": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/9a/Riddlerbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "catwoman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/91/Catbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "bane": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/39/Banebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "jack-ryder": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d0/Jackbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "maxie-zeus": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/12/Maxiebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "ras-al-ghul": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/4/49/Rasalgulbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "killer-moth": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/bc/Mothbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "ratcatcher": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/0/0e/Ratcatcherbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "firefly": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/96/Fireflybioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "amadeus-arkham": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d4/Amadeusbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "wayne-parents": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/7b/Thomasandmarthabioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "alfred": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f5/Alfredbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "aaron-cash": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/ba/Aaronbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "victor-zsasz": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/8b/Zsaszbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "poison-ivy": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/4/4c/Ivybioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "mr-freeze": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/fe/Mrfreezebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "scarecrow": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/15/Scarecrowbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "scarface": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/64/Scarbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "hush": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/a1/Hushbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "mad-hatter": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f8/Madhatterbioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "clayface": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/66/Clayfacebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "humpty-dumpty": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/c/c1/Humptybioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "tweedles": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/91/Tweedlebioaa.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "spirit-of-arkham": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/0/08/Spiritbioaa.jpg/revision/latest",
+      "kind": "bio"
+    }
+  },
+  "city": {
+    "batman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/0/05/BACBatmanProfilePic.jpeg/revision/latest",
+      "kind": "render"
+    },
+    "alfred": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/2/2d/Alfredbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "oracle": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/53/Oraclebioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "robin": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/30/Robinbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "gordon": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e0/Gordonbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "mr-freeze": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/4/4d/Mrfreezebioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "penguin": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/95/Penguinbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "hugo-strange": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/3c/Hugobioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "harley-quinn": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f4/HarleyRTAC.jpg/revision/latest",
+      "kind": "render"
+    },
+    "joker": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/ac/BACSickJoker.jpg/revision/latest",
+      "kind": "render"
+    },
+    "quincy-sharp": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/66/Quincybioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "vicki-vale": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f6/Vickybioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "two-face": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/a7/Twofacebioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "ras-al-ghul": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/0/0b/Rasalgulbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "talia-al-ghul": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e2/Taliabioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "clayface": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/ef/Clayfacebioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "riddler": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/fc/Riddlerbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "solomon-grundy": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/53/Solomonbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "catwoman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/80/Catbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "nora-fries": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d7/Norabioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "victor-zsasz": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/2/20/Zsaszbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "deadshot": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/78/Deadshotbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "azrael": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/5d/Azraelbioacu.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "mad-hatter": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/1f/Hatterbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "hush": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/ef/Hushbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "black-mask": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/83/Blackbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "jack-ryder": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/86/Jackbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "poison-ivy": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/83/Ivybioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "killer-croc": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f3/Crocbioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "bane": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e7/Banebioac.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "calendar-man": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f0/Calendarbioac.jpg/revision/latest",
+      "kind": "bio"
+    }
+  },
+  "origins": {
+    "batman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/13/BatmanArkhamOriginsRenderOfBatman.jpeg/revision/latest",
+      "kind": "render"
+    },
+    "alfred": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/81/Alfred_Pennyworth_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "gordon": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/a7/Captain_Gordon_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "barbara-gordon": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/64/Barbara_Gordon_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "vicki-vale": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/9b/Vicki_Vale_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "alberto-falcone": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/68/Alberto_Falcone_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "cyrus-pinkney": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/b2/Cyrus_Pinkney_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "bane": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e9/Bane_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "copperhead": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f8/Copperhead_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "deadshot": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/6b/Deadshot_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "deathstroke": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/56/Deathstroke_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "electrocutioner": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/10/The_Electrocutioner_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "firefly": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d8/Firefly_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "killer-croc": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/a0/Killer_Croc_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "shiva": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/7a/Shiva_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "black-mask": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/b0/Black_Mask_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "penguin": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/0/02/The_Penguin_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "anarky": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f3/Anarky_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "bird": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/5f/Bird_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "mad-hatter": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/2/26/The_Mad_Hatter_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "calendar-man": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/38/Calendar_Man_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "loose-lips": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/c/cd/Loose_Lips_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "riddler": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f8/Enigma_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "loeb": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/34/Commissioner_Loeb_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "martin-joseph": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/a3/Warden_Joseph_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "harvey-bullock": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/54/Harvey_Bullock_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "candy": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/2/2f/Candy_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "tracey": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/4/45/Tracey_Arkham_Origins.png/revision/latest",
+      "kind": "bio"
+    },
+    "harley-quinn": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/19/Harleen_quinzel_AO.png/revision/latest",
+      "kind": "render"
+    },
+    "joker": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e2/BAOJokerProfilePic.jpg/revision/latest",
+      "kind": "render"
+    }
+  },
+  "knight": {
+    "aaron-cash": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/5d/Batman_Arkham_Knight_All_Character_Bios_008.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "albert-king": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f1/Batman_Arkham_Knight_All_Character_Bios_012.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "alfred": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/3f/Batman_Arkham_Knight_All_Character_Bios_018.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "arkham-knight": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/75/Arkham_knight_bio.png/revision/latest",
+      "kind": "bio"
+    },
+    "azrael": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/93/Batman_Arkham_Knight_All_Character_Bios_028.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "batman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/c/ce/BAKBatmanProfilePic.jpg/revision/latest",
+      "kind": "render"
+    },
+    "catwoman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/b/b4/Batman_Arkham_Knight_All_Character_Bios_045.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "christina-bell": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f8/Batman_Arkham_Knight_All_Character_Bios_051.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "deacon-blackfire": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/55/Batman_Arkham_Knight_All_Character_Bios_057.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "deathstroke": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/8d/Batman_Arkham_Knight_All_Character_Bios_158.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "fire-chief": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/16/Batman_Arkham_Knight_All_Character_Bios_149.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "firefly": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e0/Batman_Arkham_Knight_All_Character_Bios_139.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "gordon": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d6/Batman_Arkham_Knight_All_Character_Bios_129.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "harley-quinn": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f3/AK_Harley.jpg/revision/latest",
+      "kind": "render"
+    },
+    "henry-adams": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/2/28/Batman_Arkham_Knight_All_Character_Bios_107.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "hush": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/3d/Batman_Arkham_Knight_All_Character_Bios_096.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "jack-ryder": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/77/Batman_Arkham_Knight_All_Character_Bios_085.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "jason-todd": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/3/32/Batman_Arkham_Knight_All_Character_Bios_075.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "johnny-charisma": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/d/d3/Batman_Arkham_Knight_All_Character_Bios_067.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "joker": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/a/ac/BAKJokerPromoPoster.jpg/revision/latest",
+      "kind": "render"
+    },
+    "francine-langstrom": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/c/c5/Batman_Arkham_Knight_All_Character_Bios_178.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "lucius-fox": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/f1/Batman_Arkham_Knight_All_Character_Bios_188.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "man-bat": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/4/40/Batman_Arkham_Knight_All_Character_Bios_200.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "wayne-parents": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/1/12/Batman_Arkham_Knight_All_Character_Bios_207.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "nightwing": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e8/NightwingBAK.png/revision/latest",
+      "kind": "bio"
+    },
+    "oracle": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/65/Batman_Arkham_Knight_All_Character_Bios_223.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "penguin": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/57/Batman_Arkham_Knight_All_Character_Bios_232.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "poison-ivy": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/8/87/Batman_Arkham_Knight_All_Character_Bios_243.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "professor-pyg": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/7c/Batman_Arkham_Knight_All_Character_Bios_253.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "red-hood": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/9/9e/Batman_Arkham_Knight_All_Character_Bios_333.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "riddler": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/5/5b/Batman_Arkham_Knight_All_Character_Bios_323.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "robin": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e1/Batman_Arkham_Knight_All_Character_Bios_312.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "scarecrow": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/76/Batman_Arkham_Knight_All_Character_Bios_304.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "simon-stagg": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/6/67/Batman_Arkham_Knight_All_Character_Bios_294.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "batgirl": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/2/2c/BatgirlBAK.png/revision/latest",
+      "kind": "bio"
+    },
+    "two-face": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/7a/Batman_Arkham_Knight_All_Character_Bios_275.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "vicki-vale": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/4/40/Batman_Arkham_Knight_All_Character_Bios_268.jpg/revision/latest",
+      "kind": "bio"
+    },
+    "batmobile": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/f/fc/Arkham_Knight-Batmobile.jpg/revision/latest",
+      "kind": "render"
+    }
+  },
+  "shadow": {
+    "batman": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/e/e2/BASBatmanProfilePic.jpg/revision/latest",
+      "kind": "render"
+    },
+    "harley-quinn": {
+      "image": "https://static.wikia.nocookie.net/arkhamcity/images/7/7f/BASHarleenProfilePic.jpg/revision/latest",
+      "kind": "render"
+    }
+  }
+}

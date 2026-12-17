@@ -22,7 +22,7 @@ A film-program retrospective of the games: dark projection surface, cold steel, 
 Full-width projection, then a four-chapter selector, poster retrospective, yellow chronological section and text-led extended series. Mobile navigation collapses and posters become a two-column layout. Focus outlines and reduced-motion preferences are respected.
 
 ## Motion
-Only the chapter projector crossfades and scales its background. The state is communicated with aria-pressed and a live announcement; keyboard arrow navigation is supported.
+Only the chapter projector fades its background between chapters. No breakout character layers, pointer tracking, scaling or parallax. The state is communicated with aria-pressed and a live announcement; keyboard arrow navigation is supported.
 
 ## Assets
 Public Steam CDN library artwork for the four games. Source and limitations documented in README.md. Fonts are remote and have system fallbacks.
